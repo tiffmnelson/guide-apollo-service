@@ -1,11 +1,11 @@
-subitems:
+entries:
   - title: Home
     url: /guide-apollo-service/pages/index
   - title: About
     url: /guide-apollo-service/about
   - title: News and Events
     url: /guide-apollo-service/pages/news-events
-  - title: Getting started
+  - title: Getting Started
     subitems:
       - title: What is Apollo?
         url: /guide-apollo-service/pages/what-apollo
@@ -15,7 +15,7 @@ subitems:
         url: /guide-apollo-service/pages/trial-demo
       - title: Sign Up
         url: /guide-apollo-service/pages/sign-up
-   - title: Resources & Training
+  - title: Resources & Training
     subitems:
       - title: Loading Genomes
         url: /guide-apollo-service/pages/loading-genomes
@@ -28,10 +28,10 @@ subitems:
       - title: Tutorials and Training
         url: /guide-apollo-service/pages/tutorials-training
       - title: FAQs
-        url: /guide-apollo-service/pages/FAQs
+        url: /guide-apollo-service/pages/faqs
       - title: Terms of Use
         url: /guide-apollo-service/pages/terms-use
-  - title: Projects using Apollo
+  - title: Projects Using Apollo
     url: /guide-apollo-service/pages/projects
   - title: Help and Contact Details
     url: /guide-apollo-service/pages/contact
@@ -39,4 +39,3 @@ subitems:
     url: /guide-apollo-service/pages/acknowledgments
   - title: Team
     url: /guide-apollo-service/team
-  
