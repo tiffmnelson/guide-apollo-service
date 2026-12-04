@@ -1,20 +1,42 @@
 subitems:
-  - title: Accessing the Service
-    url: /guide-apollo-service/pages/accessing-the-service
-  - title: Loading Genomes
-    url: /guide-apollo-service/pages/loading-genomes
-  - title: Manual Annotation
-    url: /guide-apollo-service/pages/manual-annotation
-  - title: JBrowse Visualisation
-    url: /guide-apollo-service/pages/jbrowse-visualisation
-  - title: Exporting & Sharing
-    url: /guide-apollo-service/pages/exporting-sharing
-  - title: FAQ
-    url: /guide-apollo-service/pages/faq
-  - title: Contact
-    url: /guide-apollo-service/pages/contact
+  - title: Home
+    url: /guide-apollo-service/pages/index
   - title: About
     url: /guide-apollo-service/about
-  - title: Contributors
-    url: /guide-apollo-service/contributors
+  - title: News and Events
+    url: /guide-apollo-service/pages/news-events
+  - title: Getting started
+    subitems:
+      - title: What is Apollo?
+        url: /guide-apollo-service/pages/what-apollo
+      - title: What is JBrowse?
+        url: /guide-apollo-service/pages/what-jbrowse
+      - title: Trial a Demo
+        url: /guide-apollo-service/pages/trial-demo
+      - title: Sign Up
+        url: /guide-apollo-service/pages/sign-up
+   - title: Resources & Training
+    subitems:
+      - title: Loading Genomes
+        url: /guide-apollo-service/pages/loading-genomes
+      - title: Manual Annotation
+        url: /guide-apollo-service/pages/manual-annotation
+      - title: JBrowse Visualisation
+        url: /guide-apollo-service/pages/jbrowse-visualisation
+      - title: Exporting and Sharing
+        url: /guide-apollo-service/pages/exporting-sharing
+      - title: Tutorials and Training
+        url: /guide-apollo-service/pages/exporting-sharing
+      - title: FAQs
+        url: /guide-apollo-service/pages/FAQs
+      - title: Terms of Use
+        url: /guide-apollo-service/pages/terms-use
+  - title: Projects using Apollo
+    url: /guide-apollo-service/pages/projects
+  - title: Help and Contact Details
+    url: /guide-apollo-service/pages/contact
+  - title: Acknowledging Apollo Service
+    url: /guide-apollo-service/pages/contact
+  - title: Team
+    url: /guide-apollo-service/team
   
