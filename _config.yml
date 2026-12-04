@@ -1,25 +1,36 @@
-
-# see https://github.com/ELIXIR-Belgium/elixir-toolkit-theme
+# Site settings
 title: Australian Apollo Service
 topnav_title: Apollo Service
 description: Web-based genome curation and editing tools for Australian researchers
 url: https://tiffmnelson.github.io/guide-apollo-service
-remote_theme: ELIXIR-Belgium/elixir-toolkit-theme
-gtag: G-D6F9NNJN7T  # Replace with your own or remove
+baseurl: /guide-apollo-service
+repository: tiffmnelson/guide-apollo-service
 
+# Theme
+remote_theme: ELIXIR-Belgium/elixir-toolkit-theme@2.2.0
+
+# Google Analytics
+gtag: G-D6F9NNJN7T
+
+# Theme variables
 theme_variables:
-  # Choose your brand colour (hex code)
-  theme_color: 205a86  # Keep or change to your colour
+  theme_color: 205a86
   back_to_top: true
   privacy_statement_url: 
   topnav:
-    brand_logo: assets/img/your-logo.png  # Add your logo here
+    brand_logo: assets/img/your-logo.png
     github: true
 
-exclude:
-  - README.md
-  - vendor
-  
+# Build settings
+markdown: kramdown
+
+# Plugins
+plugins:
+  - jekyll-remote-theme
+  - jekyll-sitemap
+  - elixir-toolkit-theme-plugins
+
+# Page defaults
 defaults:
   -
     scope:
@@ -30,22 +41,6 @@ defaults:
       layout: "page"
       sidebar: main
 
-plugins:
-  - elixir-toolkit-theme-plugins
-
-# Repository info
-repository: tiffmnelson/guide-apollo-service
-baseurl: /guide-apollo-service
-
-# Theme
-remote_theme: ELIXIR-Belgium/elixir-toolkit-theme@2.2.0
-
-# Build settings
-markdown: kramdown
-plugins:
-  - jekyll-remote-theme
-  - jekyll-sitemap
-
 # Exclude files
 exclude:
   - README.md
@@ -53,3 +48,4 @@ exclude:
   - LICENSE
   - skills/
   - .gitignore
+  - vendor
