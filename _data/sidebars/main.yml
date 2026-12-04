@@ -26,7 +26,7 @@ subitems:
       - title: Exporting and Sharing
         url: /guide-apollo-service/pages/exporting-sharing
       - title: Tutorials and Training
-        url: /guide-apollo-service/pages/exporting-sharing
+        url: /guide-apollo-service/pages/tutorials-training
       - title: FAQs
         url: /guide-apollo-service/pages/FAQs
       - title: Terms of Use
@@ -36,7 +36,7 @@ subitems:
   - title: Help and Contact Details
     url: /guide-apollo-service/pages/contact
   - title: Acknowledging Apollo Service
-    url: /guide-apollo-service/pages/contact
+    url: /guide-apollo-service/pages/acknowledgments
   - title: Team
     url: /guide-apollo-service/team
   
