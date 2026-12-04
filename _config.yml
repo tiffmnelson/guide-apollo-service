@@ -28,7 +28,6 @@ markdown: kramdown
 plugins:
   - jekyll-remote-theme
   - jekyll-sitemap
-  - elixir-toolkit-theme-plugins
 
 # Page defaults
 defaults:
